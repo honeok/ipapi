@@ -14,15 +14,15 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261207.1",
+    "@cloudflare/workers-types": "^5.20261209.1",
     "@eslint/js": "^9.39.5",
-    "@types/node": "^24.19.4",
+    "@types/node": "^24.19.5",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.75.0",
-    "wrangler": "^4.172.1"
+    "wrangler": "^4.173.0"
   },
   "packageManager": "pnpm@12.4.2"
 }
